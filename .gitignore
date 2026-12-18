@@ -1,0 +1,13 @@
+.idea/
+*.iml
+Final Project/frontend/node_modules/
+Final Project/frontend/dist/
+Final Project/frontend/.env
+Final Project/frontend/.env.*
+!Final Project/frontend/.env.example
+Final Project/backend/target/
+Final Project/backend/.env
+Final Project/backend/.env.*
+*.log
+.DS_Store
+Thumbs.db
